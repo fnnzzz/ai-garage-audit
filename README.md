@@ -29,9 +29,10 @@ While the system achieved high leverage across complex workflows, the audit unco
 ## Repository Structure
 
 1. **[`use-cases.md`](./use-cases.md)** — Full taxonomy of the 342 operational use cases, outcome distribution (`done`, `partial`, `failed`, `abandoned`), and domain-by-domain breakdown.
-2. **[`friction-and-failures.md`](./friction-and-failures.md)** — Root-cause analysis of the 270 friction events, including critical incidents (e.g., Outlab DB overwrite), tool-loop failures, reply-chain blindness, and compaction amnesia.
-3. **[`decision-fatigue-and-conventions.md`](./decision-fatigue-and-conventions.md)** — Analysis of the 76 unnecessary decisions pushed to Vlad and Igor, categorized by root cause (`existing_convention`, `existing_skill`, `obvious_default`, `prior_precedent`).
-4. **[`recommendations.md`](./recommendations.md)** — Concrete engineering, harness, and operational recommendations to harden Hermes, eliminate decision fatigue, and enforce strict profile/environment isolation.
+2. **[`seo-geo-backlinks-use-cases-2026-12-21.md`](./seo-geo-backlinks-use-cases-2026-12-21.md)** — Extension: UC-343 to UC-346 for Backlinks Pipeline, OpenSEO SSOT, GEO Radar, and Interactive Ask Agent.
+3. **[`friction-and-failures.md`](./friction-and-failures.md)** — Root-cause analysis of the 270 friction events, including critical incidents (e.g., Outlab DB overwrite), tool-loop failures, reply-chain blindness, and compaction amnesia.
+4. **[`decision-fatigue-and-conventions.md`](./decision-fatigue-and-conventions.md)** — Analysis of the 76 unnecessary decisions pushed to Vlad and Igor, categorized by root cause (`existing_convention`, `existing_skill`, `obvious_default`, `prior_precedent`).
+5. **[`recommendations.md`](./recommendations.md)** — Concrete engineering, harness, and operational recommendations to harden Hermes, eliminate decision fatigue, and enforce strict profile/environment isolation.
 
 ---
 
